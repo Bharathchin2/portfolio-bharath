@@ -1,0 +1,137 @@
+/* ---------- Base & Theme ---------- */
+:root{
+  --bg: #f5faf6;
+  --card: #ffffff;
+  --muted: #55635f;
+  --accent: #2e8b57;
+  --accent-2: #1f7a4d;
+  --radius: 12px;
+  --shadow: 0 6px 20px rgba(0,0,0,0.08);
+  --ff: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#f9fdf9 0%, #f1f8f3 100%);
+  font-family:var(--ff);
+  color:#0c271f;
+  padding:30px 16px;
+  display:flex;
+  justify-content:center;
+}
+.wrap{max-width:1150px;width:100%}
+
+/* ---------- Header ---------- */
+header.header{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:20px;
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.avatar-wrap{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  overflow:hidden;
+  flex-shrink:0;
+  border:4px solid rgba(46,139,87,0.1);
+}
+.avatar-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.header-content{
+  flex:1;
+  min-width:260px;
+}
+.header-content h1{
+  margin:0;
+  font-size:30px;
+}
+.header-content h3{
+  color:var(--accent-2);
+  margin:4px 0 12px 0;
+}
+.contact-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  font-size:14px;
+}
+.chip{
+  background:rgba(46,139,87,0.08);
+  padding:6px 10px;
+  border-radius:999px;
+}
+.btn{
+  background:var(--accent);
+  color:white;
+  padding:8px 14px;
+  border:none;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  cursor: pointer; /* Added for button clarity */
+}
+.btn.ghost{
+  background:transparent;
+  color:var(--accent-2);
+  border:2px solid rgba(46,139,87,0.15);
+}
+
+/* ---------- Layout ---------- */
+main{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:20px}
+section,aside{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+
+h2.section-title{margin-top:0;color:var(--accent)}
+p.muted{color:var(--muted);line-height:1.5}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;gap:12px}
+.skill-item{padding:10px;border-radius:8px;background:#fefefe;border:1px solid rgba(0,0,0,0.05)}
+.skill-item strong{color:var(--accent-2)}
+.bar{height:8px;border-radius:999px;background:rgba(0,0,0,0.05);margin-top:6px;overflow:hidden}
+.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+
+/* ---------- Soft Skills & Tools ---------- */
+.soft-grid,.tools-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.soft-chip,.tool-chip{padding:8px 12px;border-radius:999px;background:rgba(46,139,87,0.08);color:var(--accent-2);font-weight:600}
+
+/* ---------- Education ---------- */
+.edu-item{margin-bottom:12px;padding:10px;border-left:4px solid var(--accent);background:#fafefa;border-radius:8px}
+.edu-item h4{margin:0;color:var(--accent-2)}
+
+/* ---------- Projects ---------- */
+.project{margin-bottom:14px;padding:12px;border-left:4px solid var(--accent-2);background:#fff;border-radius:8px}
+.project h3{margin:0;color:var(--accent-2)}
+.project p{color:var(--muted);margin-top:6px;line-height:1.5}
+
+/* Style for Project HR elements */
+.project hr {
+  border: 0;
+  height: 1px;
+  background: #ddd;
+  margin: 16px 0;
+}
+
+/* ---------- Lists ---------- */
+.list{list-style:disc;margin-left:20px;color:var(--muted)}
+.list li{margin-bottom:6px}
+
+/* ---------- Contact Form ---------- */
+form{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+input,textarea{padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.1);font-family:inherit}
+textarea{min-height:100px}
+
+footer{text-align:center;color:var(--muted);margin-top:20px;font-size:14px}
+
+/* ---------- Media Query for Responsiveness ---------- */
+@media(max-width:900px){
+  main{grid-template-columns:1fr}
+  aside iframe{height:400px} /* Adjust height for smaller screens */
+}
